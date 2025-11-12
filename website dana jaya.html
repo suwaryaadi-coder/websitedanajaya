@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dana Jaya Architecture Studio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        header img {
+            width: 100px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p.description {
+            font-style: italic;
+            color: #555;
+        }
+        section {
+            margin-top: 40px;
+        }
+        .gallery img {
+            width: 100%;
+            max-width: 400px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 60px;
+        }
+        a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="C:\Users\SUWARYA\Pictures\dana jaya.jpg" />
+        <h1>Dana Jaya Architecture Studio</h1>
+        <p>Studio with Tropical Design Solutions</p>
+        <p><strong>Located in:</strong> Jl. Raya Mambal, Abiansemal, Kec. Abiansemal, Kabupaten Badung, Bali 80352 </p>
+    </header>
+    <main>
+        <section>
+            <h2>Tentang Kami</h2>
+            <p>Dana Jaya Architecture Studio adalah studio arsitektur yang berfokus pada desain tropis yang inovatif dan solusi bangunan yang berkelanjutan.</p>
+        </section>
+
+        <section>
+            <h2>Portofolio</h2>
+            <div class="gallery">
+                <img src="C:\Users\SUWARYA\Pictures\danaj.jpg" />
+                <img src="C:\Users\SUWARYA\Pictures\danaa.jpg" />
+                <img src="C:\Users\SUWARYA\Pictures\agusbajus.jpg" />
+                <img src="C:\Users\SUWARYA\Pictures\agus.jpg" />
+            </div>
+        </section>
+
+        <section>
+            <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hubungi Kami dengan Pilihan Kontak</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f7f7f7;
+    text-align: center;
+  }
+
+  h3 {
+    color: #333;
+    margin-bottom: 15px;
+  }
+
+  .contact-button {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 18px;
+    color: white;
+    background-color: #0056b3;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+  }
+
+  .contact-button:hover {
+    background-color: #0056b3;
+  }
+
+  .contact-button::after {
+    content: "";
+    position: absolute;
+    width: 120%;
+    height: 100%;
+    top: 0;
+    left: -110%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: skewX(-25deg);
+    transition: left 0.5s ease;
+  }
+
+  .contact-button:hover::after {
+    left: 110%;
+  }
+
+  .contact-button:active {
+    transform: scale(0.2s);
+    transition: transform 0.1s;
+  }
+
+  /* Modal Style */
+  .modal {
+    display: none; /* Hidden secara default */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5); /* transparan */
+  }
+
+  .modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 320px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+  }
+
+  .modal-content h4 {
+    margin-bottom: 20px;
+    color: #007BFF;
+  }
+
+  .modal-content a {
+    display: block;
+    color: white;
+    background-color: #2980b9;
+    padding: 12px 0;
+    border-radius: 6px;
+    margin: 10px 0;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+
+  .modal-content a:hover {
+    background-color: #0056b3;
+  }
+
+  .close-btn {
+    margin-top: 15px;
+    background-color: #ff0800;
+  }
+
+  .close-btn:hover {
+    background-color: #c9302c;
+  }
+</style>
+</head>
+<body>
+
+<h3>Hubungi Kami</h3>
+
+<button id="openModalBtn" class="contact-button">Hubungi Kami</button>
+
+<!-- Modal -->
+<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <h4>Pilih Cara Menghubungi</h4>
+    <a href="https://www.instagram.com/danajaya.studio?igsh=d3FwYTVxaGIwbW9s" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/+6282340302188" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="danajaya.architecture@gmail.com">Email (Gmail)</a>
+    <button id="closeModalBtn" class="contact-button close-btn">Tutup</button>
+  </div>
+</div>
+
+<script>
+  const openModalBtn = document.getElementById('openModalBtn');
+  const contactModal = document.getElementById('contactModal');
+  const closeModalBtn = document.getElementById('closeModalBtn');
+
+  openModalBtn.addEventListener('click', () => {
+    contactModal.style.display = 'block';
+  });
+
+  closeModalBtn.addEventListener('click', () => {
+    contactModal.style.display = 'none';
+  });
+
+  // Tutup modal saat user klik di luar modal-content
+  window.addEventListener('click', (e) => {
+    if(e.target === contactModal){
+      contactModal.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
+        </section>
+    </main>
+    <footer>
+        &copy; 2024 Dana Jaya Architecture Studio - All rights reserved.
+    </footer>
+</body>
+</html>
